@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "type": "providers",
+  "slug": "omniroute",
+  "name": "omniroute",
+  "displayName": "Omniroute",
+  "version": "1.0.0",
+  "category": "ai-gateway",
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Official OstroJS Omniroute multi-provider AI gateway with unified routing, sticky KV prompt caching, and automatic failover across frontier coding models.",
+  "providerType": "omniroute",
+  "authType": "bearer",
+  "defaultBaseUrl": "https://omniroute.ostrojs.com/v1",
+  "efforts": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "defaultModels": [
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code (Smart Route)",
+      "isDefault": true
+    },
+    {
+      "id": "ostro-smart",
+      "name": "Ostro Smart Router",
+      "isDefault": false
+    },
+    {
+      "id": "gpt-auto",
+      "name": "GPT Auto",
+      "isDefault": false
+    },
+    {
+      "id": "claude-web-chat",
+      "name": "Claude Web Chat",
+      "isDefault": false
+    },
+    {
+      "id": "Kimi Coding",
+      "name": "Kimi Coding",
+      "isDefault": false
+    },
+    {
+      "id": "non-stop",
+      "name": "Non-Stop Autonomous",
+      "isDefault": false
+    }
+  ],
+  "tierDefaults": {
+    "reasoning": {
+      "model": "ostro-smart",
+      "effort": "high"
+    },
+    "coding": {
+      "model": "kilo-code",
+      "effort": "medium"
+    },
+    "fast": {
+      "model": "gpt-auto",
+      "effort": "low"
+    }
+  },
+  "entry": "adapter.cjs",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/omniroute#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/omniroute/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/omniroute.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/omniroute"
+  }
+}
